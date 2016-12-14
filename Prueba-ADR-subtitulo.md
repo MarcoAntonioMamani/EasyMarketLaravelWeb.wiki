@@ -1,0 +1,1 @@
+detalle subtitulo  _Sidebar 
